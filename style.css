@@ -1,0 +1,224 @@
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  background-color: #2e6f4084;
+  color: #000000;
+}
+
+header {
+  background-color: #eaa050;
+  color: #0066ff;
+  padding: 25px 0;
+  text-align: center;
+  box-shadow: 0 4px 6px rgb(0, 0, 0, 0.1);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+}
+
+header p {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: rgb(244, 244, 244);
+}
+
+nav {
+  background-color: #343a40;
+  text-align: center;
+  padding: 20px 0;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  margin: 0 20px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  letter-spacing: 2px;
+}
+
+nav a:hover {
+  color: #ffa500;
+  text-decoration: underline;
+}
+
+section {
+  padding: 35px;
+  margin: 30px auto;
+  max-width: 900px;
+  background-image: linear-gradient(#cfffdc, #cab9b9);
+  color: #000000;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px #546373;
+  transition: box-shadow 0.5s ease;
+}
+
+section:hover {
+  box-shadow: 0 6px 18px #cfffdc;
+}
+
+section h2 {
+  color: #a085ac;
+  font-weight: 700;
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table th,
+table td {
+  border: 1px solid #000000;
+  padding: 12px;
+  font-size: 20px;
+  font-weight: 600;
+  text-align: center;
+}
+
+table th {
+  background-color: #d09f9f;
+  font-weight: 900;
+  font-size: 24px;
+  color: #000000;
+}
+
+table tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+table tr:nth-child(odd) {
+  background-color: azure;
+  color: #000000;
+}
+
+table tr:hover {
+  background-color: #e2f493;
+  color: #000000;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  margin: 12px 0;
+  font-size: 1.2rem;
+  line-height: 2.6;
+  letter-spacing: 2px;
+}
+
+ul li strong {
+  color: #007bff;
+}
+
+form {
+  max-width: 650px;
+  margin: 25px auto;
+}
+
+form label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  text-align: center;
+  font-size: 1.2rem;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  padding: 20px;
+  margin-bottom: 18px;
+  border: 2px solid #b16f6f;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+form input:focus,
+form textarea:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+form button {
+  background-color: #007bff;
+  color: #ffffff;
+  padding: 15px 20px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  box-shadow: 1px 1px 0px rgb(0, 0, 0);
+  transition: background-color 0.3s ease;
+}
+
+form button:hover {
+  background-color: #0056b3;
+  color: #ffffff;
+  box-shadow: 0 4px 6px rgb(0, 0, 0);
+  transition: form button 1.3s ease;
+}
+
+form button:active {
+  background-color: #ff280c;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+footer {
+  background-color: #343a40;
+  color: #ffffff;
+  text-align: center;
+  padding: 20px 0;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+footer a {
+  color: #ffa500;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 2rem;
+  }
+
+  nav a {
+    margin: 0 10px;
+    font-size: 1rem;
+  }
+
+  section {
+    padding: 20px;
+    margin: 20px auto;
+  }
+
+  form input,
+  form textarea {
+    padding: 15px;
+    font-size: 0.9rem;
+  }
+
+  form button {
+    padding: 10px 15px;
+    font-size: 1rem;
+  }
+}
